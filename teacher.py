@@ -1,0 +1,6 @@
+Tname = input("Enter teacher name: ")
+Tsubject = input("Enter teacher subject: ")
+Tcourse = input("Enter teacher course code: ")
+print("Teacher Name: ", Tname)
+print("Teacher Subject: ", Tsubject)
+print("Teacher Course Code: ", Tcourse)
